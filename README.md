@@ -3,6 +3,8 @@ I'm a Fullstack web developer, UI/UX designer, and multimedia animator! I aim to
 
 ![color picker](https://adriansblinkiecollection.neocities.org/y31.gif "A blinkie with a colour palette")
 
+<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+          
 <!--
 **Lila-EV/Lila-EV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
