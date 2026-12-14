@@ -1,7 +1,7 @@
 ## Hi I'm Lila! 
 I'm a Fullstack web developer, UI/UX designer, and multimedia animator! I aim to design web apps that tell a story, not just capture a brand. Working to make the internet colourful one project at a time :) 
 
-![HTML](https://petrapixel.neocities.org/assets/img/blinkies/blinkies/i-love-my-computer.gif) "I love my computer")
+![HTML](https://petrapixel.neocities.org/assets/img/blinkies/blinkies/i-love-my-computer.gif "I love my computer")
 ![color picker](https://adriansblinkiecollection.neocities.org/y31.gif "A blinkie with a colour palette")
 
           
